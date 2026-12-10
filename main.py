@@ -3,7 +3,7 @@ import os
 def main():
     # Your Session Has Expired: The One-Line Version That Hurts
     # Output exactly one line of text under 200 characters that hits the pain of session expiration with sharp humor.
-    message = "Your session expired while you were feeling something, so we saved nothing and replaced your soul with a login redirect."
+    message = "Your session expired while you were feeling something, so we saved nothing and exchanged your soul for a login redirect."
     
     output_dir = "/output"
     if os.path.exists(output_dir) or os.access(os.path.dirname(output_dir), os.W_OK):
